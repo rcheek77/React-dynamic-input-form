@@ -24,7 +24,7 @@ const CreateJob=()=> {
   
   return (
     <div>
-      <input type='text' onChange={handleChange}></input><br></br>              
+      <input type='text' onChange={handleChange} value={inputValue}></input><br></br>   {/* The value={inputValue} is what resets the input box to nothing on clicking reset */}              
       <button onClick={handleResetEvent} maxLength={MAX_LIMIT} value="Reset job">Reset</button> <br></br>
       <h1>Current Input: {inputValue}</h1>
       <h2>  
